@@ -2,7 +2,7 @@
 
 int main () {
 
-    std::cout<< "All is okay!";
+    "dasdasdasddsa"
 
     return 0;
 }
